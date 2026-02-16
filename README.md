@@ -1,7 +1,7 @@
-FLASK NOTES APP
+FLASK NOTES APP~
 Simple Notes Management Application using Flask
 
-DESCRIPTION
+DESCRIPTION~
 
 This is a simple web-based Notes application built with Flask.
 The app allows users to:
@@ -16,7 +16,7 @@ Add two numbers using a JSON API endpoint
 
 All notes are stored in memory using a Python list.
 
-FEATURES
+FEATURES~
 
 Add new notes
 
@@ -28,14 +28,14 @@ JSON API endpoint to add two numbers
 
 Beginner-friendly Flask structure
 
-TECH STACK
+TECH STACK~
 
 Backend: Python
 Framework: Flask
 Frontend: HTML (Jinja2 Templates)
 API Testing: Postman
 
-PROJECT STRUCTURE
+PROJECT STRUCTURE~
 
 project-folder/
 
@@ -45,7 +45,7 @@ index.html
 edit.html
 README.txt
 
-INSTALLATION & SETUP
+INSTALLATION & SETUP~
 
 Clone the repository
 
@@ -69,7 +69,7 @@ Install Flask
 
 pip install flask
 
-RUNNING THE APPLICATION
+RUNNING THE APPLICATION~
 
 python app.py
 
@@ -115,7 +115,7 @@ Example Response:
 "sum": 15
 }
 
-IMPORTANT NOTES
+IMPORTANT NOTES~
 
 Notes are stored in memory only.
 
@@ -123,7 +123,7 @@ Data will be lost when the server restarts.
 
 This project is intended for learning purposes.
 
-FUTURE IMPROVEMENTS
+FUTURE IMPROVEMENTS~
 
 Add database support (SQLite or PostgreSQL)
 
