@@ -140,6 +140,6 @@ Free to use for educational purposes.
 
 <img width="548" height="379" alt="image" src="https://github.com/user-attachments/assets/76d77a5d-7278-4b87-8c31-eca8e0ad30d3" />
 
-<img width="513" height="330" alt="image" src="https://github.com/user-attachments/assets/d395533b-f665-4f2e-b834-f42b05bc5ac6" />
+<img width="548" height="379" alt="image" src="https://github.com/user-attachments/assets/d395533b-f665-4f2e-b834-f42b05bc5ac6" />
 
 
